@@ -3,7 +3,7 @@
 # Chaitra - Repository Analysis
 1.Forking a repository creates a new independent repo under our account.Whereas cloning a repo creates a offline version on our desktop from where we can work on our code and push changes to the remote repo using some commands.
 <br>
-2.This repo is composed using the Vite framework.
+2.This app is a react application made using vite and typescript.
 <br>
 3.The workflow in this repo runs when a pull request is made to the main branch,or when code is pushed to it.There isnt any test in the workflow that may block the merging as they are only echo commands which would always run.
 <br>
