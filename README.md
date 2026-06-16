@@ -1,9 +1,12 @@
 # React + TypeScript + Vite
 
 # Chaitra - Repository Analysis
-1.Forking a repository creates a new independent repo under our account.Whereas cloning a repo creates a offline version on our desktop from where we can work on our code and push chnages to our repo using some commands.
+1.Forking a repository creates a new independent repo under our account.Whereas cloning a repo creates a offline version on our desktop from where we can work on our code and push changes to the remote repo using some commands.
+<br>
 2.This repo is composed using the Vite framework.
+<br>
 3.The workflow in this repo runs when a pull request is made to the main branch,or when code is pushed to it.There isnt any test in the workflow that may block the merging as they are only echo commands which would always run.
+<br>
 
 # Git commands
 ## git clone repo-url
@@ -16,6 +19,7 @@ adds all the untracked/modified files to the staging area.
 commits all the staged files and saves them in repo history.
 ## git push origin main
 push the contents of the local main branch to the origin branch in remote repo.
+<br>
 
 
 
