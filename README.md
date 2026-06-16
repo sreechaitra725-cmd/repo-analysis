@@ -1,6 +1,25 @@
 # React + TypeScript + Vite
 
-# Harshith - Repository Analysis
+# Chaitra - Repository Analysis
+1.Forking a repository creates a new independent repo under our account.Whereas cloning a repo creates a offline version on our desktop from where we can work on our code and push chnages to our repo using some commands.
+2.This repo is composed using the Vite framework.
+3.The workflow in this repo runs when a pull request is made to the main branch,or when code is pushed to it.There isnt any test in the workflow that may block the merging as they are only echo commands which would always run.
+
+# Git commands
+## git clone repo-url
+used for cloning a repo on your pc or desktop.
+## git checkout -b new_branch_name
+used for creating a new branch in the repo.
+## git add .
+adds all the untracked/modified files to the staging area.
+## git commit -m "meaningful msg"
+commits all the staged files and saves them in repo history.
+## git push origin main
+push the contents of the local main branch to the origin branch in remote repo.
+
+
+
+
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
